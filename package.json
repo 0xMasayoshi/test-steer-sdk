@@ -1,0 +1,15 @@
+{
+  "name": "test-steer-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx test-steer-sdk.ts"
+  },
+  "dependencies": {
+    "@steerprotocol/sdk": "1.30.2"
+  },
+  "devDependencies": {
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}
